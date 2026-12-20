@@ -1,5 +1,5 @@
 # 시간 관리국 · Department of Time
-
+https://www.youtube.com/watch?v=kqeAKZ5nLbA
 **한 물체를 과거로 되돌리는 동안 다른 물체를 미래로 보내 길을 여는 1인칭 3D 퍼즐 게임입니다.** 시간 거래를 독점하는 기관에 출근한 플레이어는 시간총으로 고장 난 설비를 복구하고, 출입 권한을 얻어 퇴근을 시도합니다.
 
 **팀 Flicker · 싱글플레이 · Windows 10/11 x64 · C++20 · DirectX 11**
